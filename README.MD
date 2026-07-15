@@ -50,8 +50,28 @@ git clone https://github.com/danielTumise/ePharmaTrack.git
 
 ## Screenshots
 
-Screenshots will be added soon.
+## Screenshots
 
+### Login Screen
+![Login](login.png)
+
+### User Registration
+![Register](register.png)
+
+### Main Dashboard
+![Main](main.png)
+
+### Point of Sale
+![POS](pos.png)
+
+### Sales History
+![Sales History](sales%20history.png)
+
+### Low Stock Alert
+![Low Stock](low%20stock.png)
+
+### Expired Products
+![Expired](expired.png)
 ## Future Improvements
 
 - Barcode Scanner Support
