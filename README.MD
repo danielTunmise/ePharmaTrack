@@ -1,5 +1,10 @@
 # 💊 ePharmaTrack
 
+![C#](https://img.shields.io/badge/C%23-.NET-blue)
+![WinForms](https://img.shields.io/badge/WinForms-Desktop-blue)
+![SQLite](https://img.shields.io/badge/Database-SQLite-green)
+![License](https://img.shields.io/badge/License-MIT-yellow)
+
 A desktop pharmaceutical inventory and sales management system built with **C# WinForms** and **SQLite**. The application helps pharmacies and small medical stores manage inventory, users, and sales through a simple and user-friendly interface.
 
 ## Features
